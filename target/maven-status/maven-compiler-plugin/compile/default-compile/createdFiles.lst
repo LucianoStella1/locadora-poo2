@@ -1,0 +1,5 @@
+br\edu\ifrs\veranopolis\exemploorm\Produto.class
+br\edu\ifrs\veranopolis\exemploorm\HibernateUtil.class
+br\edu\ifrs\veranopolis\exemploorm\Carrinho.class
+br\edu\ifrs\veranopolis\exemploorm\Cliente.class
+br\edu\ifrs\veranopolis\exemploorm\ExemploORM.class
